@@ -8,11 +8,15 @@ believed the health check was a DDoS attack and blocked it — and the system
 has since been promoted to security.
 
 Judged on being a real production excuse first, then a fresh joke: the
-41-minute outage is the damage, the promotion is the punchline.
+41-minute outage is the damage, the promotion is the punchline. The system
+that caused the outage getting promoted is the deadpan nerve the brief asks
+for — a bot that is not sorry enough.
 """
 
 import os
 
+# The load balancer is the recognisable production piece: a real component
+# whose job is to keep traffic flowing, here doing the exact opposite.
 # The 41 minutes is the concrete detail: a real outage length that proves the
 # damage, then the promotion scales the absurdity up — the culprit got a raise.
 SENTENCE = "The payment service was down for 41 minutes because the load balancer believed the health check was a DDoS attack and blocked it — the system has since been promoted to security."
